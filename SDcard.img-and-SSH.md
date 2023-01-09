@@ -22,10 +22,10 @@ Connect to the risc v with the user root and the password starfive and the ip yo
 
 Now you should be connected to the VF2 and be logged in now you can flash the firmware and after that shutdown the sdcard.img
 
-Flash firmware. See here for a video:
-Updating the VisionFive 2 Firmware (Read video description!) - YouTube 1
-With forum post: VisionFive 2 Debian Image(December) Released - #43 by LivingLinux
-Or here for text instructions (Can be translated with google): Starfive VisonFive2（RISC-V SBC） で遊ぶ – その2 ファームウェアの書き換え | ず＠沖縄
+Flash firmware. See here for a video:https://www.youtube.com/watch?v=KyUA3YEV95w
+
+With forum post: https://forum.rvspace.org/t/visionfive-2-debian-image-december-released/1097/43
+Or here for text instructions (Can be translated with google): https://www.zukeran.org/shin/d/2023/01/07/visionfive2-2/
 
 After the successful firmware flash, flash the debian69 image onto the SDcard and boot it up.
 

@@ -2,17 +2,15 @@ see: https://github.com/eswincomputing/eswin_6600u
 
 install the software (see software) then:
 
- wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/gcc-10_10.2.1-6_riscv64.deb
+wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/gcc-10_10.2.1-6_riscv64.deb
 
- wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/gcc-10-base_10.2.1-6_riscv64.deb
+wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/gcc-10-base_10.2.1-6_riscv64.deb
 
- wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/cpp-10_10.2.1-6_riscv64.deb
+wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/cpp-10_10.2.1-6_riscv64.deb
 
- wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/libgcc-10-dev_10.2.1-6_riscv64.deb
+wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/libgcc-10-dev_10.2.1-6_riscv64.deb
 
-
-
-dpkg -i gcc-10_10.3.0-15_riscv64.deb gcc-10-base_10.3.0-15_riscv64.deb cpp-10_10.3.0-15_riscv64.deb libgcc-10-dev_10.3.0-15_riscv64.deb
+dpkg -i *.deb
 
 git clone https://github.com/eswincomputing/eswin_6600u
 

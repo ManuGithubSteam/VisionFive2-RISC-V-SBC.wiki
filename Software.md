@@ -1,3 +1,3 @@
 Software to install
 
-apt install gcc-riscv64-linux-gnu make vim htop git
+apt install gcc-riscv64-linux-gnu make vim htop git unzip gparted usbutils pciutils xterm tcsh

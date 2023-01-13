@@ -25,6 +25,8 @@ make starfive_visionfive2_defconfig
 make -j4
 
 #
+make modules
+
 make modules_install
 
 wget https://github.com/eswincomputing/eswin_6600u/raw/master/firmware/ECR6600U_transport.bin

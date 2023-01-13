@@ -1,3 +1,7 @@
+https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/gcc-10_10.2.1-17_riscv64.deb
+https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/libstdc%2B%2B6_10.2.1-6_riscv64.deb
+
+
 git clone https://github.com/starfive-tech/linux
 
 cd linux

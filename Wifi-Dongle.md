@@ -1,25 +1,36 @@
-see: https://github.com/eswincomputing/eswin_6600u
+git clone https://github.com/starfive-tech/linux
+cd linux
+touch .scmversion
+git checkout --track origin/JH7110_VisionFive2_devel
+vi Makefile
+VERSION = 5
+PATCHLEVEL = 15
+SUBLEVEL = 0
+EXTRAVERSION = -starfive
+NAME = Trick or Treat
+git pull
+sudo apt install flex
+sudo apt install bison
+sudo apt install bc
+make starfive_visionfive2_defconfig
+make -j4
 
-install the software (see software) then:
+#
+make modules_install
 
-wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/gcc-10_10.2.1-6_riscv64.deb
+wget https://github.com/eswincomputing/eswin_6600u/raw/master/firmware/ECR6600U_transport.bin
+cp ECR6600U_transport.bin /lib/firmware
 
-wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/gcc-10-base_10.2.1-6_riscv64.deb
+vi /lib/firmware/wifi_ecr6600u.cfg
 
-wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/cpp-10_10.2.1-6_riscv64.deb
+DRIVER_LOG_LEVEL=0x10800f
+FW_LOG_LEVEL=2
+FW_LOG_TYPE=0
 
-wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/libgcc-10-dev_10.2.1-6_riscv64.deb
 
-dpkg -i *.deb
+git clone https://github.com/eswincomputing/eswin_6600u/
 
-git clone https://github.com/eswincomputing/eswin_6600u
+cd /home/user/eswin_6600u
+make KERNELDIR=/<path to linux from step 1>/linux/ KBUILDDIR=/<path to linux from step 1>/linux/ product=6600u
 
-cd eswin_6600u
-
-mkdir -p /usr/src/linux-headers-5.15.0-starfive/arch/riscv/kernel/vdso
-
-cp /usr/src/linux-headers-5.15.0-starfive/arch/riscv/Makefile  /usr/src/linux-headers-5.15.0-starfive/arch/riscv/kernel/vdso
-
-make product=6600u
-
-sudo insmod wlan_ecr6600.ko dl_fw=1 fw_name="firmware/ECR6600U_transport.bin"
+modprobe wlan_ecr6600u_usb

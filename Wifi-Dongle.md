@@ -1,36 +1,49 @@
 git clone https://github.com/starfive-tech/linux
+
 cd linux
+
 touch .scmversion
+
 git checkout --track origin/JH7110_VisionFive2_devel
+
 vi Makefile
+
 VERSION = 5
+
 PATCHLEVEL = 15
+
 SUBLEVEL = 0
+
 EXTRAVERSION = -starfive
+
 NAME = Trick or Treat
+
 git pull
-sudo apt install flex
-sudo apt install bison
-sudo apt install bc
+
 make starfive_visionfive2_defconfig
+
 make -j4
 
 #
 make modules_install
 
 wget https://github.com/eswincomputing/eswin_6600u/raw/master/firmware/ECR6600U_transport.bin
+
 cp ECR6600U_transport.bin /lib/firmware
 
 vi /lib/firmware/wifi_ecr6600u.cfg
 
 DRIVER_LOG_LEVEL=0x10800f
+
 FW_LOG_LEVEL=2
+
 FW_LOG_TYPE=0
 
 
 git clone https://github.com/eswincomputing/eswin_6600u/
 
 cd /home/user/eswin_6600u
+
 make KERNELDIR=/<path to linux from step 1>/linux/ KBUILDDIR=/<path to linux from step 1>/linux/ product=6600u
 
 modprobe wlan_ecr6600u_usb

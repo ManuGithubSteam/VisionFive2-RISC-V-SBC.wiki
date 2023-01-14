@@ -5,6 +5,10 @@ wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-risc
 
 dpkg -i libgcc-10-dev_10.2.1-6_riscv64.deb gcc-10_10.2.1-6_riscv64.deb cpp-10_10.2.1-6_riscv64.deb gcc-10-base_10.2.1-6_riscv64.deb
 
+rm /usr/bin/gcc
+ln -s /usr/bin/gcc-10 /usr/bin/gcc
+ls -l /usr/bin/gcc
+
 git clone https://github.com/starfive-tech/linux
 
 cd linux

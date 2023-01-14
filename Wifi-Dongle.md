@@ -2,6 +2,9 @@ For this one:
 https://www.amazon.de/Edimax-EW-7811Un-Wi-Fi-Nano-Adapter/dp/B08D3DBP55/?pd_rd_r=43f6e5a3-65ce-45a7-af78-5dce629bb826
 Just recompile the kernel with the RT UWB* Wifi drivers directly into the kernel and install the firmware package
 
+wget http://http.us.debian.org/debian/pool/non-free/f/firmware-nonfree/firmware-realtek_20221214-3_all.deb
+dpkg -i firmware-realtek_20221214-3_all.deb
+
 
 #
 

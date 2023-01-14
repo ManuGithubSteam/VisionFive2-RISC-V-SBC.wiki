@@ -1,3 +1,10 @@
+For this one:
+https://www.amazon.de/Edimax-EW-7811Un-Wi-Fi-Nano-Adapter/dp/B08D3DBP55/?pd_rd_r=43f6e5a3-65ce-45a7-af78-5dce629bb826
+Just recompile the kernel with the RT UWB* Wifi drivers directly into the kernel and install the firmware package
+
+
+#
+
 wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/cpp-10_10.2.1-6_riscv64.deb
 wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/gcc-10_10.2.1-6_riscv64.deb 
 wget https://snapshot.debian.org/archive/debian-ports/20210219T015619Z/pool-riscv64/main/g/gcc-10/libgcc-10-dev_10.2.1-6_riscv64.deb
